@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/dheerajkumar97-power-bi-custom-mcp-server-with-python-claude-ai-integration-badge.png)](https://mseep.ai/app/dheerajkumar97-power-bi-custom-mcp-server-with-python-claude-ai-integration)
+
 # Power BI Desktop MCP Server
 
 A Model Context Protocol (MCP) server that enables Claude to interact with Power BI Desktop through the XMLA endpoint using Analysis Services.
